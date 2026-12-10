@@ -1,0 +1,446 @@
+[
+  {
+    "slug": "business-cards",
+    "name": {
+      "tk": "Wizitkalar",
+      "ru": "Визитки",
+      "en": "Business cards"
+    },
+    "desc": {
+      "tk": "Kompaniýaňyz we şahsyýetiňiz üçin wizitkalar: dürli kagyz, örtük we bezeg görnüşleri.",
+      "ru": "Визитки для вашей компании и личного бренда: разные виды бумаги, покрытий и отделки.",
+      "en": "Business cards for your company and personal brand: a choice of paper, coatings and finishes."
+    },
+    "products": [
+      {
+        "slug": "standard-business-cards",
+        "featured": true,
+        "name": {
+          "tk": "Standart wizitkalar",
+          "ru": "Стандартные визитки",
+          "en": "Standard business cards"
+        },
+        "desc": {
+          "tk": "Klassiki 90×50 mm ölçegli wizitkalar. Mat ýa-da ýalpyldawuk laminasiýa bilen, iki tarapy çap edilýär.",
+          "ru": "Классические визитки 90×50 мм. Двусторонняя печать, матовая или глянцевая ламинация на выбор.",
+          "en": "Classic 90×50 mm business cards. Double-sided printing with matte or glossy lamination."
+        },
+        "sort_order": 1,
+        "images": [
+          "/images/products/standard-business-cards-1.jpg",
+          "/images/products/standard-business-cards-2.jpg"
+        ]
+      },
+      {
+        "slug": "soft-touch-business-cards",
+        "featured": false,
+        "name": {
+          "tk": "Premium soft-touch wizitkalar",
+          "ru": "Премиум визитки soft-touch",
+          "en": "Premium soft-touch business cards"
+        },
+        "desc": {
+          "tk": "Galyň kagyz we ýumşak, barmaga ýakymly örtük. Ýatda galýan täsir galdyrýar.",
+          "ru": "Плотная бумага и бархатистое покрытие soft-touch. Визитка, которую приятно держать в руках.",
+          "en": "Thick stock with a velvety soft-touch coating. A card that feels as good as it looks."
+        },
+        "sort_order": 2,
+        "images": [
+          "/images/products/soft-touch-business-cards-1.jpg",
+          "/images/products/soft-touch-business-cards-2.jpg"
+        ]
+      },
+      {
+        "slug": "foil-business-cards",
+        "featured": false,
+        "name": {
+          "tk": "Folga bilen wizitkalar",
+          "ru": "Визитки с фольгированием",
+          "en": "Foil-stamped business cards"
+        },
+        "desc": {
+          "tk": "Logotip ýa-da tekst altyn, kümüş ýaly folga bilen bezelýär.",
+          "ru": "Логотип или текст выделяется золотой или серебряной фольгой.",
+          "en": "Logo or text highlighted with gold or silver foil."
+        },
+        "sort_order": 3,
+        "images": [
+          "/images/products/foil-business-cards-1.jpg",
+          "/images/products/foil-business-cards-2.jpg"
+        ]
+      }
+    ],
+    "sort_order": 1,
+    "cover": "/images/categories/business-cards.jpg"
+  },
+  {
+    "slug": "flyers",
+    "name": {
+      "tk": "Flyerler",
+      "ru": "Флаеры",
+      "en": "Flyers"
+    },
+    "desc": {
+      "tk": "Aksiýalar, açylyşlar we çäreler üçin flyerler, bukletler we afişalar.",
+      "ru": "Флаеры, буклеты и афиши для акций, открытий и мероприятий.",
+      "en": "Flyers, brochures and posters for promotions, openings and events."
+    },
+    "products": [
+      {
+        "slug": "a5-flyers",
+        "featured": true,
+        "name": {
+          "tk": "A5 flyerler",
+          "ru": "Флаеры А5",
+          "en": "A5 flyers"
+        },
+        "desc": {
+          "tk": "A5 formatda bir ýa-da iki taraply flyerler. Uly tiražlar üçin amatly.",
+          "ru": "Флаеры формата А5, односторонние или двусторонние. Удобны для больших тиражей.",
+          "en": "A5 flyers, single or double-sided. Ideal for large print runs."
+        },
+        "sort_order": 1,
+        "images": [
+          "/images/products/a5-flyers-1.jpg",
+          "/images/products/a5-flyers-2.jpg"
+        ]
+      },
+      {
+        "slug": "folded-brochures",
+        "featured": false,
+        "name": {
+          "tk": "Bukjalan bukletler",
+          "ru": "Буклеты со сгибом",
+          "en": "Folded brochures"
+        },
+        "desc": {
+          "tk": "Iki ýa-da üç bukulan bukletler: hyzmatlaryňyzy we harytlaryňyzy giňişleýin görkeziň.",
+          "ru": "Буклеты в два или три сложения: расскажите о товарах и услугах подробнее.",
+          "en": "Bi-fold and tri-fold brochures to present your products and services in detail."
+        },
+        "sort_order": 2,
+        "images": [
+          "/images/products/folded-brochures-1.jpg",
+          "/images/products/folded-brochures-2.jpg"
+        ]
+      },
+      {
+        "slug": "posters",
+        "featured": false,
+        "name": {
+          "tk": "Afişalar we plakatlar",
+          "ru": "Афиши и плакаты",
+          "en": "Posters"
+        },
+        "desc": {
+          "tk": "A3, A2 we beýleki ölçeglerde reňkli afişalar.",
+          "ru": "Яркие афиши и плакаты форматов А3, А2 и других.",
+          "en": "Vivid posters in A3, A2 and other sizes."
+        },
+        "sort_order": 3,
+        "images": [
+          "/images/products/posters-1.jpg",
+          "/images/products/posters-2.jpg"
+        ]
+      }
+    ],
+    "sort_order": 2,
+    "cover": "/images/categories/flyers.jpg"
+  },
+  {
+    "slug": "menu",
+    "name": {
+      "tk": "Menu",
+      "ru": "Меню",
+      "en": "Menu"
+    },
+    "desc": {
+      "tk": "Restoranlar, kafeler we kofehanalar üçin menýular: papkalar, stol kartalary, laminasiýa.",
+      "ru": "Меню для ресторанов, кафе и кофеен: папки, настольные карточки, ламинирование.",
+      "en": "Menus for restaurants, cafés and coffee shops: folders, table cards, lamination."
+    },
+    "products": [
+      {
+        "slug": "restaurant-menu",
+        "featured": true,
+        "name": {
+          "tk": "Restoran menýusy",
+          "ru": "Меню для ресторана",
+          "en": "Restaurant menu"
+        },
+        "desc": {
+          "tk": "Gaty gaply ýa-da halka bilen birleşdirilen menýu. Ýygnaýan sahypalaryň sany islegiňize görä.",
+          "ru": "Меню в твёрдой обложке или на кольцах. Количество страниц — по вашему желанию.",
+          "en": "Hard-cover or ring-bound menu. Any number of pages."
+        },
+        "sort_order": 1,
+        "images": [
+          "/images/products/restaurant-menu-1.jpg",
+          "/images/products/restaurant-menu-2.jpg"
+        ]
+      },
+      {
+        "slug": "table-menu-cards",
+        "featured": false,
+        "name": {
+          "tk": "Stol menýu kartalary",
+          "ru": "Настольное меню",
+          "en": "Table menu cards"
+        },
+        "desc": {
+          "tk": "Stolda durýan kiçi menýu kartalary we aksiýa stendleri.",
+          "ru": "Компактные настольные карточки меню и промо-тенты для столов.",
+          "en": "Compact table cards and promo tents for the table."
+        },
+        "sort_order": 2,
+        "images": [
+          "/images/products/table-menu-cards-1.jpg",
+          "/images/products/table-menu-cards-2.jpg"
+        ]
+      },
+      {
+        "slug": "laminated-menu",
+        "featured": false,
+        "name": {
+          "tk": "Laminirlenen menýu",
+          "ru": "Ламинированное меню",
+          "en": "Laminated menu"
+        },
+        "desc": {
+          "tk": "Suwa we hapa çydamly laminirlenen menýu. Ýygy ulanylýan ýerler üçin.",
+          "ru": "Ламинированное меню, устойчивое к влаге и пятнам. Для мест с высокой проходимостью.",
+          "en": "Laminated menus resistant to moisture and stains. Built for busy venues."
+        },
+        "sort_order": 3,
+        "images": [
+          "/images/products/laminated-menu-1.jpg",
+          "/images/products/laminated-menu-2.jpg"
+        ]
+      }
+    ],
+    "sort_order": 3,
+    "cover": "/images/categories/menu.jpg"
+  },
+  {
+    "slug": "banners-stickers",
+    "name": {
+      "tk": "Banner we stikerler",
+      "ru": "Баннеры и стикеры",
+      "en": "Banners & stickers"
+    },
+    "desc": {
+      "tk": "Daşarky we içerki mahabat: bannerler, roll-up stendler, stikerler we ýelimli plýonkalar.",
+      "ru": "Наружная и внутренняя реклама: баннеры, ролл-апы, наклейки и плёнки.",
+      "en": "Outdoor and indoor advertising: banners, roll-ups, stickers and films."
+    },
+    "products": [
+      {
+        "slug": "vinyl-banner",
+        "featured": true,
+        "name": {
+          "tk": "Winil banner",
+          "ru": "Виниловый баннер",
+          "en": "Vinyl banner"
+        },
+        "desc": {
+          "tk": "Daşarda ulanmak üçin çydamly winil banner. Ölçegi islegiňize görä, gözenekleri bilen.",
+          "ru": "Прочный виниловый баннер для улицы. Любой размер, люверсы по периметру.",
+          "en": "Durable vinyl banner for outdoor use. Any size, eyelets around the edge."
+        },
+        "sort_order": 1,
+        "images": [
+          "/images/products/vinyl-banner-1.jpg",
+          "/images/products/vinyl-banner-2.jpg"
+        ]
+      },
+      {
+        "slug": "roll-up-stand",
+        "featured": false,
+        "name": {
+          "tk": "Roll-up stendi",
+          "ru": "Ролл-ап стенд",
+          "en": "Roll-up stand"
+        },
+        "desc": {
+          "tk": "Ýeňil göçürilýän stend: sergilerde we söwda nokatlarynda ulanmak üçin.",
+          "ru": "Лёгкий мобильный стенд для выставок, презентаций и торговых точек.",
+          "en": "Lightweight portable stand for exhibitions, presentations and shops."
+        },
+        "sort_order": 2,
+        "images": [
+          "/images/products/roll-up-stand-1.jpg",
+          "/images/products/roll-up-stand-2.jpg"
+        ]
+      },
+      {
+        "slug": "die-cut-stickers",
+        "featured": true,
+        "name": {
+          "tk": "Stikerler",
+          "ru": "Наклейки и стикеры",
+          "en": "Die-cut stickers"
+        },
+        "desc": {
+          "tk": "Islendik görnüşde kesilen stikerler: logotip, gaplama, brend.",
+          "ru": "Наклейки любой формы с контурной резкой: логотипы, упаковка, брендинг.",
+          "en": "Stickers cut to any shape: logos, packaging, branding."
+        },
+        "sort_order": 3,
+        "images": [
+          "/images/products/die-cut-stickers-1.jpg",
+          "/images/products/die-cut-stickers-2.jpg"
+        ]
+      }
+    ],
+    "sort_order": 4,
+    "cover": "/images/categories/banners-stickers.jpg"
+  },
+  {
+    "slug": "invitations-favors",
+    "name": {
+      "tk": "Çakylyk we toý paýlar",
+      "ru": "Приглашения и свадебная продукция",
+      "en": "Invitations & wedding favors"
+    },
+    "desc": {
+      "tk": "Toý, doglan gün we beýleki dabaralar üçin çakylyklar, paý gutulary we bezegler.",
+      "ru": "Приглашения, коробочки для гостей и украшения для свадеб, дней рождения и других торжеств.",
+      "en": "Invitations, favor boxes and decorations for weddings, birthdays and other celebrations."
+    },
+    "products": [
+      {
+        "slug": "wedding-invitations",
+        "featured": true,
+        "name": {
+          "tk": "Toý çakylyklary",
+          "ru": "Свадебные приглашения",
+          "en": "Wedding invitations"
+        },
+        "desc": {
+          "tk": "Owadan dizaýnly toý çakylyklary: folga, gabartma we ýörite kagyz bilen.",
+          "ru": "Свадебные приглашения с красивым дизайном: фольга, тиснение, дизайнерская бумага.",
+          "en": "Wedding invitations with elegant design: foil, embossing and specialty paper."
+        },
+        "sort_order": 1,
+        "images": [
+          "/images/products/wedding-invitations-1.jpg",
+          "/images/products/wedding-invitations-2.jpg"
+        ]
+      },
+      {
+        "slug": "birthday-invitations",
+        "featured": false,
+        "name": {
+          "tk": "Doglan gün çakylyklary",
+          "ru": "Приглашения на день рождения",
+          "en": "Birthday invitations"
+        },
+        "desc": {
+          "tk": "Çagalar we ulular üçin şadyýan çakylyk kartalary.",
+          "ru": "Яркие пригласительные для детей и взрослых.",
+          "en": "Cheerful invitation cards for kids and adults."
+        },
+        "sort_order": 2,
+        "images": [
+          "/images/products/birthday-invitations-1.jpg",
+          "/images/products/birthday-invitations-2.jpg"
+        ]
+      },
+      {
+        "slug": "favor-boxes",
+        "featured": true,
+        "name": {
+          "tk": "Toý paýlary üçin gutular",
+          "ru": "Бонбоньерки и коробочки для гостей",
+          "en": "Favor boxes"
+        },
+        "desc": {
+          "tk": "Myhmanlar üçin sowgat gutulary: ady we senäni ýazmak bilen.",
+          "ru": "Коробочки для подарков гостям с именами и датой торжества.",
+          "en": "Gift boxes for guests, personalised with names and the date."
+        },
+        "sort_order": 3,
+        "images": [
+          "/images/products/favor-boxes-1.jpg",
+          "/images/products/favor-boxes-2.jpg"
+        ]
+      }
+    ],
+    "sort_order": 5,
+    "cover": "/images/categories/invitations-favors.jpg"
+  },
+  {
+    "slug": "office-supplies",
+    "name": {
+      "tk": "Ofis üçin harytlar",
+      "ru": "Товары для офиса",
+      "en": "Office supplies"
+    },
+    "desc": {
+      "tk": "Firma stili bilen ofis çap önümleri: blankalar, konwertler, bloknotlar, papkalar.",
+      "ru": "Офисная печатная продукция в фирменном стиле: бланки, конверты, блокноты, папки.",
+      "en": "Branded office print products: letterheads, envelopes, notebooks, folders."
+    },
+    "products": [
+      {
+        "slug": "letterheads-envelopes",
+        "featured": false,
+        "name": {
+          "tk": "Firma blankalary we konwertler",
+          "ru": "Фирменные бланки и конверты",
+          "en": "Letterheads & envelopes"
+        },
+        "desc": {
+          "tk": "Resmi hatlar üçin blankalar we deň stildäki konwertler.",
+          "ru": "Бланки для деловой переписки и конверты в едином стиле.",
+          "en": "Letterheads for business letters and matching envelopes."
+        },
+        "sort_order": 1,
+        "images": [
+          "/images/products/letterheads-envelopes-1.jpg",
+          "/images/products/letterheads-envelopes-2.jpg"
+        ]
+      },
+      {
+        "slug": "notebooks",
+        "featured": true,
+        "name": {
+          "tk": "Bloknotlar",
+          "ru": "Блокноты",
+          "en": "Notebooks"
+        },
+        "desc": {
+          "tk": "Logotipli bloknotlar: pružina, tikilen ýa-da ýelimlenen görnüşde.",
+          "ru": "Блокноты с логотипом: на пружине, сшитые или клеевые.",
+          "en": "Notebooks with your logo: spiral, sewn or glued binding."
+        },
+        "sort_order": 2,
+        "images": [
+          "/images/products/notebooks-1.jpg",
+          "/images/products/notebooks-2.jpg"
+        ]
+      },
+      {
+        "slug": "folders",
+        "featured": false,
+        "name": {
+          "tk": "Papkalar",
+          "ru": "Папки",
+          "en": "Folders"
+        },
+        "desc": {
+          "tk": "Resminamalar üçin brendlenen papkalar we gaplar.",
+          "ru": "Фирменные папки и обложки для документов.",
+          "en": "Branded presentation folders for documents."
+        },
+        "sort_order": 3,
+        "images": [
+          "/images/products/folders-1.jpg",
+          "/images/products/folders-2.jpg"
+        ]
+      }
+    ],
+    "sort_order": 6,
+    "cover": "/images/categories/office-supplies.jpg"
+  }
+]
