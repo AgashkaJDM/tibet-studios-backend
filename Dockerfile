@@ -31,4 +31,6 @@ RUN sed -ri -e 's!/var/www/html!${APACHE_DOCUMENT_ROOT}!g' /etc/apache2/sites-av
 CMD sed -i "s/80/${PORT:-80}/g" /etc/apache2/ports.conf /etc/apache2/sites-available/*.conf \
     && php artisan config:clear \
     && php artisan migrate --force \
+    && php artisan db:seed --force \
     && apache2-foreground
+
