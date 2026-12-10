@@ -140,7 +140,7 @@ class ProductController extends Controller
                 continue;
             }
 
-            $path = $request->image("images.$index")->scale(width: 1600)->toWebp()->storePublicly('products', 'public');
+            $path = $request->image("images.$index")->scale(width: 1600)->toWebp()->storePublicly('products', ImageUrl::disk());
 
             $image = new ProductImage();
             $image->product_id = $product->id;
@@ -155,7 +155,7 @@ class ProductController extends Controller
     {
         $images = $product->images()->whereIn('id', $request->input('delete_images', []))->get();
 
-        Storage::disk('public')->delete(ImageUrl::onlyStored($images->pluck('path')->all()));
+        Storage::disk(ImageUrl::disk())->delete(ImageUrl::onlyStored($images->pluck('path')->all()));
 
         $product->images()->whereIn('id', $images->pluck('id'))->delete();
     }

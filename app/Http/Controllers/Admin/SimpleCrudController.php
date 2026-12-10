@@ -85,7 +85,7 @@ abstract class SimpleCrudController extends Controller
         $item = $config['model']::findOrFail($id);
 
         if ($config['image']) {
-            Storage::disk('public')->delete(ImageUrl::onlyStored([$item->{'image'}]));
+            Storage::disk(ImageUrl::disk())->delete(ImageUrl::onlyStored([$item->{'image'}]));
         }
 
         $item->delete();
@@ -134,9 +134,9 @@ abstract class SimpleCrudController extends Controller
 
         [, $width, $height, $dir] = $config['image'];
 
-        $path = $request->image('image')->cover($width, $height)->toWebp()->storePublicly($dir, 'public');
+        $path = $request->image('image')->cover($width, $height)->toWebp()->storePublicly($dir, ImageUrl::disk());
 
-        Storage::disk('public')->delete(ImageUrl::onlyStored([$item->image]));
+        Storage::disk(ImageUrl::disk())->delete(ImageUrl::onlyStored([$item->image]));
 
         $item->image = $path;
     }

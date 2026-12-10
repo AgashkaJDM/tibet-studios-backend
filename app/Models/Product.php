@@ -52,6 +52,6 @@ class Product extends Model
 
         $this->delete(); // the database removes product_images rows (cascade)
 
-        Storage::disk('public')->delete(ImageUrl::onlyStored($paths));
+        Storage::disk(ImageUrl::disk())->delete(ImageUrl::onlyStored($paths));
     }
 }

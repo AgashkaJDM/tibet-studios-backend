@@ -23,8 +23,14 @@ class ImageUrl
             return null;
         }
 
-        // url() takes the address from the current request, so it does not depend on APP_URL being correct.
-        return self::isFrontend($path) ? $path : url('storage/'.ltrim($path, '/'));
+        if (self::isFrontend($path)) {
+            return $path;
+        }
+
+        /** @var \Illuminate\Filesystem\FilesystemAdapter $storage */
+        $storage = Storage::disk(self::disk());
+
+        return $storage->url(ltrim($path, '/'));
     }
 
     /** URL for the admin panel, which lives on another address than the Vue site. */
@@ -45,5 +51,12 @@ class ImageUrl
     public static function onlyStored(array $paths): array
     {
         return array_values(array_filter($paths, fn ($path) => $path && ! self::isFrontend($path)));
+    }
+
+
+
+    public static function disk(): string
+    {
+        return config('filesystems.default') === 's3' ? 's3' : 'public';
     }
 }

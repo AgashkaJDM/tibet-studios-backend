@@ -9,6 +9,7 @@ use App\Services\ImageUrl;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 
+
 class CategoryController extends Controller
 {
     use HandlesTranslations;
@@ -99,9 +100,9 @@ class CategoryController extends Controller
             return;
         }
 
-        $path = $request->image('cover')->cover(1200, 800)->toWebp()->storePublicly('categories', 'public');
+        $path = $request->image('cover')->cover(1200, 800)->toWebp()->storePublicly('categories', ImageUrl::disk());
 
-        Storage::disk('public')->delete(ImageUrl::onlyStored([$category->cover_image]));
+        Storage::disk(ImageUrl::disk())->delete(ImageUrl::onlyStored([$category->cover_image]));
 
         $category->cover_image = $path;
         $category->save();
