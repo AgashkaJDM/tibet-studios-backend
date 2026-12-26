@@ -17,6 +17,7 @@
                     <tr>
                         @if($config['image'])<th style="width: 120px;"></th>@endif
                         <th>{{ $config['list_label'] ?? ($config['list'] === 'author' ? 'Customer' : 'Title (TK)') }}</th>
+                        <th style="width: 80px;">Order</th>
                         <th>Status</th>
                         <th class="text-end">Actions</th>
                     </tr>
@@ -31,6 +32,7 @@
                                 <div class="fw-semibold">{{ $item->{$config['list']} ?: '—' }}</div>
                                 @if($config['list'] === 'author' && $item->company)<div class="text-muted small">{{ $item->company }}</div>@endif
                             </td>
+                            <td>{{ $item->sort_order }}</td>
                             <td>
                                 <span class="badge {{ $item->is_active ? 'text-bg-success' : 'text-bg-secondary' }}">{{ $item->is_active ? 'Active' : 'Hidden' }}</span>
                             </td>
@@ -46,7 +48,7 @@
                             </td>
                         </tr>
                     @empty
-                        <tr><td colspan="5" class="text-center text-muted py-4">Nothing here yet.</td></tr>
+                        <tr><td colspan="6" class="text-center text-muted py-4">Nothing here yet.</td></tr>
                     @endforelse
                 </tbody>
             </table>

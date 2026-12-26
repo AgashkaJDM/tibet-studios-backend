@@ -46,6 +46,15 @@
                         </div>
                     @endif
 
+                    <div class="col-md-2">
+                        <label class="form-label" for="sort_order">Order</label>
+                        <input id="sort_order" type="number" min="0" name="sort_order"
+                               value="{{ old('sort_order', $item->exists ? $item->sort_order : ($config['model']::max('sort_order') + 1)) }}"
+                               class="form-control @error('sort_order') is-invalid @enderror">
+                        <div class="form-text">1 is shown first.</div>
+                        @error('sort_order')<div class="invalid-feedback">{{ $message }}</div>@enderror
+                    </div>
+
                     <div class="col-md-2 d-flex align-items-end">
                         <input type="hidden" name="is_active" value="0">
                         <div class="form-check form-switch">

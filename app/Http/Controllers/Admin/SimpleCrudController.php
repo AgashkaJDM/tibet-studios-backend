@@ -97,6 +97,7 @@ abstract class SimpleCrudController extends Controller
     {
         $rules = [
             'is_active' => 'boolean',
+            'sort_order' => 'nullable|integer|min:0|max:100000',
         ];
 
         foreach ($config['translated'] as $field => [$label, $type, $max, $required]) {
@@ -122,6 +123,7 @@ abstract class SimpleCrudController extends Controller
             $item->{$field} = $request->input($field);
         }
 
+        $item->sort_order = $request->integer('sort_order');
         $item->is_active = $request->boolean('is_active');
     }
 
